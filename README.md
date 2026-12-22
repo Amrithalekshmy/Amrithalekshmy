@@ -1,5 +1,11 @@
 # 💫 About Me:
-I'm a computer science student who wants to work as a full stack <br>developer. I'm currently in my first year of college and I am <br>familiar with Python and HTML. I've started learning Java and CSS in<br>an effort to learn machine learning. I'd like to work with others on projects <br>that use Python as their programming language. I'm looking for <br>assistance learning Java and C++.
+Second-year Computer Science student at **Amrita Vishwa Vidyapeetham, Amritapuri**,
+exploring different areas of computing to find the one I want to go deep in.
+
+### What I'm into
+- 🧩 **Competitive programming**: solving problems regularly and improving step by step
+- ⚙️ **Backend development**: building APIs and services with Python and FastAPI
+- ⚛️ **Quantum computing**: learning the fundamentals and how quantum algorithms work
 
 
 ## 🌐 Socials:
@@ -21,7 +27,7 @@ I'm a computer science student who wants to work as a full stack <br>developer. 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=Amrithalekshmy&limit=5&theme=shadow_blue&combine_all_yearly_contributions=true)
 
----
+
 [![](https://visitcount.itsvg.in/api?id=Amrithalekshmy&icon=4&color=2)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
